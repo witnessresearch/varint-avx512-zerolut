@@ -24,4 +24,4 @@ bash reproduce_v4.sh
 ```
 
 ---
-**Witness Research** · https://witnessresearch.vercel.app · Founded by Aarav Shah
+**Qedent Research** · https://witnessresearch.vercel.app · Founded by Aarav Shah
